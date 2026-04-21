@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Big Decimal Arithmetic</string>
+    <string name="edit_port">Enter port number</string>
+    <string name="edit_host">Enter host domain name</string>
+    <string name="button_connect">Connect to Server</string>
+    <string name="edit_num1">Enter first big decimal</string>
+    <string name="edit_num2">Enter second big decimal</string>
+    <string name="edit_operation">Enter desired operation to be performed</string>
+    <string name="button_send">Calculate</string>
+    <string name="header">Enter two big decimals then the operation to be done. Put the operation as either: add, sub, mult, or shuffle</string>
+</resources>
